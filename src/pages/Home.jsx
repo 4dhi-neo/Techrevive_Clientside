@@ -185,7 +185,8 @@ function Home({ isDarkMode, onToggleTheme }) {
             style={{ color: "var(--accent)" }}
             href="#services"
           >
-            Find a repair service <span aria-hidden="true">→</span>
+            Find a repair service 
+            <span aria-hidden="true">→</span>
           </a>
         </section>
       </main>

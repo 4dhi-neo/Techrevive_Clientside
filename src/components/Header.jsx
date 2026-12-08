@@ -39,8 +39,8 @@ function Header({ isDarkMode, onToggleTheme }) {
           className="flex items-center gap-3 no-underline"
           to={logoPath}
         >
-          <span className="grid h-11 w-11 place-items-center rounded-xl text-xl font-bold theme-primary">
-            T
+          <span className="grid h-11 w-11 place-items-center rounded-xl text-xl font-bold ">
+            <img src="/tech.png" alt="" />
           </span>
 
           <span className="text-lg font-bold theme-text">
